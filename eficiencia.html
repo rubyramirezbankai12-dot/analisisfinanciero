@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="liquidez.css">
+    <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+    
+     <div id="div-principal">
+        <div id="div-entradas">
+            <table>
+                <tr>
+                    <th>Entradas</th>
+                </tr>
+                <tr>
+                    <td>Costo de ventas</td>
+                    <td><input type="text" id="in-cv"></td>
+                </tr>
+                <tr>
+                    <td>Inventarios</td>
+                    <td><input type="text" id="in-inv"></td>
+                </tr>
+                <tr>
+                    <td>Ventas a credito</td>
+                    <td><input type="text" id="in-vc"></td>
+                </tr>
+                <tr>
+                    <td>Cuentas por cobrar</td>
+                    <td><input type="text" id="in-cpc"></td>
+                </tr>
+                <tr>
+                    <td>Compras a credito</td>
+                    <td><input type="text" id="in-ccredic"></td>
+                </tr>
+                <tr>
+                    <td>Cuentas por pagar </td>
+                    <td><input type="text" id="in-cpp"></td>
+                </tr>
+                <tr>
+                    <td>Ventas totales</td>
+                    <td><input type="text" id="in-vt"></td>
+                </tr>
+                 <tr>
+                    <td>Activos totales</td>
+                    <td><input type="text" id="in-at"></td>
+                </tr>
+            </table>
+        </div>
+        <div id="div-salida">
+            <table>
+                <tr>
+                    <th>Salida</th>
+                </tr>
+                <tr>
+                    <td>Resultado RI</td>
+                    <td><input type="text" id="res-ri"></td>
+                </tr>
+                <tr>
+                    <td>Resultado PPI</td>
+                    <td><input type="text" id="res-ppi"></td>
+                </tr>
+                <tr>
+                    <td>Resultado RCxC</td>
+                    <td><input type="text" id="res-rcxc"></td>
+                </tr>
+                <tr>
+                    <td>Resultado PPC</td>
+                    <td><input type="text" id="res-ppc"></td>
+                </tr>
+                <tr>
+                    <td>Resultado RCxP</td>
+                    <td><input type="text" id="res-rcxp"></td>
+                </tr>
+                <tr>
+                    <td>Resultado PPP</td>
+                    <td><input type="text" id="res-ppp"></td>
+                </tr>
+                <tr>
+                    <td>Resultado CO</td>
+                    <td><input type="text" id="res-co"></td>
+                </tr>
+                <tr>
+                    <td>Resultado CE</td>
+                    <td><input type="text" id="res-ce"></td>
+                </tr>
+                <tr>
+                    <td>Resultado RAT</td>
+                    <td><input type="text" id="res-rat"></td>
+                </tr>
+            </table>
+        </div>
+        <div id="div-botones">
+            <p>
+                <button onclick="CalcularEficiencia();">Calcular</button>
+                <button onclick="Limpiar();">Borrar</button>
+            </p>
+        </div>
+    </div>
+    <div class="grafica">
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+    </div>
+     <div class="linea"></div>
+    <script src="liquidez.js"></script>
+</body>
+</html>

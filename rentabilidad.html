@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="liquidez.css">
+    <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+     <div id="div-principal">
+        <div id="div-entradas">
+            <table>
+                <tr>
+                    <th>Entradas</th>
+                </tr>
+                <tr>
+                    <td>Utilidad bruta</td>
+                    <td><input type="text" id="in-ub"></td>
+                </tr>
+                <tr>
+                    <td>Utilidad de operacion</td>
+                    <td><input type="text" id="in-up"></td>
+                </tr>
+                <tr>
+                    <td>Utilidad neta</td>
+                    <td><input type="text" id="in-un"></td>
+                </tr>
+                <tr>
+                    <td>Activo total</td>
+                    <td><input type="text" id="in-acttotal"></td>
+                </tr>
+                <tr>
+                    <td>Capital contribuido</td>
+                    <td><input type="text" id="in-cc"></td>
+                </tr>
+                <tr>
+                    <td>Capital contable</td>
+                    <td><input type="text" id="in-ccont"></td>
+                </tr>
+                <tr>
+                    <td>Ventas</td>
+                    <td><input type="text" id="in-ven"></td>
+                </tr>
+            </table>
+        </div>
+        <div id="div-salida">
+            <table>
+                <tr>
+                    <th>Salida</th>
+                </tr>
+                <tr>
+                    <td>Margen bruto</td>
+                    <td><input type="text" id="res-mb"></td>
+                </tr>
+                <tr>
+                    <td>Margen operativo</td>
+                    <td><input type="text" id="res-mo"></td>
+                </tr>
+                <tr>
+                    <td>Margen neto</td>
+                    <td><input type="text" id="res-mn"></td>
+                </tr>
+                <tr>
+                    <td>ROA</td>
+                    <td><input type="text" id="res-roa"></td>
+                </tr>
+                <tr>
+                    <td>ROCE</td>
+                    <td><input type="text" id="res-roce"></td>
+                </tr>
+                <tr>
+                    <td>ROE</td>
+                    <td><input type="text" id="res-roe"></td>
+                </tr>
+            </table>
+        </div>
+        <div id="div-botones">
+            <p>
+                <button onclick="CalcularRentabilidad();">Calcular</button>
+                <button onclick="Limpiar();">Borrar</button>
+            </p>
+        </div>
+    </div>
+    <div class="grafica">
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+    </div>
+     <div class="linea"></div>
+    <script src="liquidez.js"></script>
+</body>
+</html>

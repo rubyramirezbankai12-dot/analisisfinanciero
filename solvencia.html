@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="liquidez.css">
+    <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+    <div id="div-principal">
+        <div id="div-entradas">
+            <table>
+                <tr>
+                    <th>Entradas</th>
+                </tr>
+                <tr>
+                    <td>Activo total</td>
+                    <td><input type="text" id="in-at"></td>
+                </tr>
+                <tr>
+                    <td>Pasivo total</td>
+                    <td><input type="text" id="in-pt"></td>
+                </tr>
+                <tr>
+                    <td>Utilidad de Operación</td>
+                    <td><input type="text" id="in-uo"></td>
+                </tr>
+                <tr>
+                    <td>Interés</td>
+                    <td><input type="text" id="in-int"></td>
+                </tr>
+            </table>
+        </div>
+        <div id="div-salida">
+            <table>
+                <tr>
+                    <th>Salida</th>
+                </tr>
+                <tr>
+                    <td>Apalancamiento</td>
+                    <td><input type="text" id="res-ap"></td>
+                </tr>
+                <tr>
+                    <td>Cobertura de interés</td>
+                    <td><input type="text" id="res-ci"></td>
+                </tr>
+            </table>
+        </div>
+        <div id="div-botones">
+            <p>
+                <button onclick="CalcularSolvencia();">Calcular</button>
+                <button onclick="Limpiar();">Borrar</button>
+            </p>
+        </div>
+    </div>
+    <div class="grafica">
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+        <div class="barra"></div>
+    </div>
+    <div class="linea"></div>
+    <script src="liquidez.js"></script>
+</body>
+</html>

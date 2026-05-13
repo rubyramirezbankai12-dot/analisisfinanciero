@@ -1,0 +1,12 @@
+#div-principal {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+#div-entradas {
+    grid-column: 1;
+}
+
+#div-salida {
+    grid-column: 2;
+}

@@ -1,0 +1,66 @@
+#div-contenido {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.botones {
+    width: 200px;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.botones:nth-child(1){
+    background-color: #1B9CFC;
+}
+
+.botones:nth-child(2){
+    background-color: #0FB9B1;
+}
+
+.botones:nth-child(3){
+    background-color: #3867D6;
+}
+
+.botones:nth-child(4){
+    background-color: #8854D0;
+}
+
+.botones:hover{
+    transform: scale(1.05);
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+
+    background-image:
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url('imagenFinanzas.jpg');
+
+    background-size: cover;
+    background-position: center;
+
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#div-principal{
+    background-color: rgba(255,255,255,0.95);
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0px 8px 25px rgba(0,0,0,0.4);
+}
